@@ -14,9 +14,3 @@
    前回のcommitから変更点を見る
    git log
    commitの履歴を表示する (edited)
-
-n.taguchi [2:08 PM]
-去年のプログラミング演習で使ってたから発掘
-
-n.taguchi [2:08 PM]
-管理者以外はこれ覚えておけば大体なんとかなる
