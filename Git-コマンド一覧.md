@@ -1,16 +1,14 @@
 使いそうなコマンド(このプロジェクトで使う)
 
-clone https://github.com/~/~2
+* **clone https://github.com/~/~2**
   githubに上がっているプロジェクトを自分のローカルに作成する このコマンドを実行したディレクトリに ~2 が作成されて、~2/を編集する。新しい環境で作業を始める時に実行してね^^
-commit -am "メッセージ"
+* **commit -am "メッセージ"**
   現在の状態を保存する。オプションはaで変更のあったファイルすべて、mでメッセージを追加
-add <ファイル名>
+* **add <ファイル名>**
   指定したファイルをgitの管理に入れる。新しく自分でファイルを作った時とかに実行
-
-   push (-u origin master)
+* **push (-u origin master)**
    ローカルの変更をサーバーにアップロードする。-u origin master はつけなくてもたぶんOK…
-
-   git status
+*** git status**
    前回のcommitから変更点を見る
-   git log
-   commitの履歴を表示する (edited)
+* **git log**
+commitの履歴を表示する (edited)
