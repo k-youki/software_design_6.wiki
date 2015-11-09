@@ -19,4 +19,6 @@ Wall
 * int y:壁のコアのy座標
 
 Base
- * int hp:本拠地の耐久治
+* int hp:本拠地の耐久値
+* int x:本拠地のx座標
+* int y:本拠地のy座標 
